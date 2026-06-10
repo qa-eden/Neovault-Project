@@ -1,0 +1,26 @@
+.exchange-layout { display:grid;grid-template-columns:1.3fr 1fr;gap:20px; }
+.exchange-card { }
+.exchange-input-group { display:flex;align-items:center;gap:12px;margin-bottom:20px; }
+.exchange-field { flex:1; }
+.exchange-field label { font-size:0.78rem;font-weight:600;color:var(--text-3);display:block;margin-bottom:7px;font-family:var(--font-display); }
+.ex-input-wrap { border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;display:flex; }
+.ex-currency-select { border:none;background:var(--off-white);padding:12px;font-family:var(--font-body);font-size:0.88rem;color:var(--text-1);cursor:pointer;outline:none;min-width:90px;border-right:1px solid var(--border); }
+.ex-amount-input { border:none;flex:1;padding:12px;font-family:var(--font-display);font-size:1rem;font-weight:700;color:var(--text-1);outline:none;width:100%; }
+.ex-name { font-size:0.74rem;color:var(--text-4);margin-top:4px; }
+.swap-btn { width:40px;height:40px;border:1.5px solid var(--border);border-radius:50%;background:var(--white);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--text-2);transition:all 0.2s;flex-shrink:0; }
+.swap-btn:hover { border-color:var(--green);color:var(--green);background:var(--green-light); }
+.rate-display { background:var(--off-white);border-radius:var(--radius);padding:14px 16px;margin-bottom:16px; }
+.rate-row { display:flex;justify-content:space-between;padding:5px 0;font-size:0.84rem;color:var(--text-3); }
+.rate-row strong { color:var(--text-1); }
+.rates-list { display:flex;flex-direction:column;gap:2px; }
+.rate-item { display:flex;align-items:center;gap:10px;padding:10px 8px;border-radius:var(--radius);transition:background 0.15s; }
+.rate-item:hover { background:var(--off-white); }
+.rate-flag { font-size:1.4rem;flex-shrink:0; }
+.rate-info { flex:1; }
+.rate-pair { font-size:0.88rem;font-weight:600;font-family:var(--font-display); }
+.rate-full-name { font-size:0.72rem;color:var(--text-4); }
+.rate-value { font-family:var(--font-display);font-size:0.9rem;font-weight:800;color:var(--text-1); }
+.rate-change { font-size:0.75rem;font-weight:700;min-width:50px;text-align:right; }
+.rate-change.up { color:var(--green); }
+.rate-change.down { color:var(--red); }
+@media(max-width:800px){ .exchange-layout{grid-template-columns:1fr;} .exchange-input-group{flex-direction:column;} .swap-btn{transform:rotate(90deg);} }

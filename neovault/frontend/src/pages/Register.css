@@ -1,0 +1,4 @@
+.register-page { grid-template-columns: 1fr 560px; }
+.register-form-panel { overflow-y:auto; padding:48px 48px; }
+.register-name-row { display:grid;grid-template-columns:1fr 1fr;gap:0 14px; }
+@media(max-width:500px){ .register-name-row{grid-template-columns:1fr;} }

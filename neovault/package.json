@@ -1,0 +1,13 @@
+{
+  "name": "neovault",
+  "version": "1.0.0",
+  "description": "NeoVault Digital Banking Platform — Monorepo Root",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && node src/db/seed.js",
+    "start:api": "cd backend && node src/server.js",
+    "start:frontend": "cd frontend && npm start",
+    "dev:api": "cd backend && npm run dev"
+  },
+  "private": true
+}

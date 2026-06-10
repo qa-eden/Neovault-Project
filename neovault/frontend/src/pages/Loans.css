@@ -1,0 +1,28 @@
+.credit-banner { display:flex;gap:32px;align-items:center;margin-bottom:28px;padding:28px; }
+.credit-score-wrap { position:relative;width:130px;height:80px;flex-shrink:0; }
+.score-arc { width:100%;height:100%; }
+.score-center { position:absolute;bottom:0;left:50%;transform:translateX(-50%);text-align:center; }
+.score-num { font-family:var(--font-display);font-size:1.8rem;font-weight:900; }
+.score-label { font-size:0.75rem;color:var(--green);font-weight:700; }
+.credit-title { font-family:var(--font-display);font-size:1.2rem;font-weight:900;margin-bottom:4px; }
+.credit-sub { font-size:0.88rem;color:var(--text-3);margin-bottom:16px; }
+.credit-factors { display:grid;grid-template-columns:1fr 1fr;gap:8px; }
+.factor-row { display:flex;justify-content:space-between;align-items:center;background:var(--off-white);border-radius:8px;padding:7px 10px; }
+.factor-key { font-size:0.78rem;color:var(--text-2); }
+.loan-tabs { display:flex;gap:8px;margin-bottom:20px; }
+.loan-tab { padding:9px 20px;border-radius:var(--radius-full);border:1.5px solid var(--border);background:var(--white);cursor:pointer;font-family:var(--font-display);font-size:0.84rem;font-weight:700;color:var(--text-3);transition:all 0.15s; }
+.loan-tab.active { background:var(--text-1);color:var(--white);border-color:var(--text-1); }
+.loans-list { display:flex;flex-direction:column;gap:16px; }
+.loan-card { padding:22px; }
+.loan-card-top { display:flex;justify-content:space-between;margin-bottom:18px; }
+.loan-type { font-family:var(--font-display);font-size:1rem;font-weight:800; }
+.loan-id { font-size:0.75rem;color:var(--text-4);margin-top:2px; }
+.loan-figures { display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px; }
+.lf-label { font-size:0.75rem;color:var(--text-3);margin-bottom:4px; }
+.lf-val { font-family:var(--font-display);font-size:0.95rem;font-weight:800; }
+.loan-bar-track { height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin-bottom:6px; }
+.loan-bar-fill { height:100%;background:var(--green);border-radius:99px;transition:width 0.8s; }
+.loan-bar-label { font-size:0.75rem;color:var(--text-4); }
+.apply-grid { display:grid;grid-template-columns:1fr 1fr;gap:0 16px; }
+.apply-form { max-width:560px; }
+@media(max-width:700px){ .credit-banner{flex-direction:column;text-align:center;} .loan-figures{grid-template-columns:1fr 1fr;} .apply-grid{grid-template-columns:1fr;} }

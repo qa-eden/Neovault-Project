@@ -1,0 +1,22 @@
+.kyc-layout { display:flex;flex-direction:column;gap:20px;max-width:600px; }
+.kyc-status-card { padding:24px; }
+.kyc-status-top { display:flex;align-items:center;gap:16px;margin-bottom:12px; }
+.kyc-status-icon { width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;border:2px solid; }
+.kyc-status-pending .kyc-status-icon   { background:var(--amber-light);border-color:#fde68a;color:var(--amber); }
+.kyc-status-approved .kyc-status-icon  { background:var(--green-light);border-color:#a7f3d0;color:var(--green); }
+.kyc-status-rejected .kyc-status-icon  { background:var(--red-light);border-color:#fecaca;color:var(--red); }
+.kyc-status-not_submitted .kyc-status-icon { background:var(--surface-2);border-color:var(--border);color:var(--text-3); }
+.kyc-status-title { font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-4);font-family:var(--font-display);font-weight:800;margin-bottom:4px; }
+.kyc-status-message { font-size:0.88rem;color:var(--text-3);line-height:1.6; }
+.kyc-notes { background:var(--red-light);border:1px solid #fecaca;border-radius:var(--radius);padding:10px 14px;font-size:0.84rem;color:#991b1b;margin-top:12px; }
+.kyc-meta { font-size:0.78rem;color:var(--text-4);margin-top:8px; }
+.kyc-form-title { font-family:var(--font-display);font-size:1.1rem;font-weight:800;margin-bottom:6px; }
+.kyc-form-sub { font-size:0.88rem;color:var(--text-3);margin-bottom:20px; }
+.kyc-disclaimer { display:flex;align-items:flex-start;gap:10px;background:var(--blue-light);border:1px solid #bfdbfe;border-radius:var(--radius);padding:12px;margin-bottom:16px; }
+.kyc-disclaimer p { font-size:0.8rem;color:#1e40af;line-height:1.5; }
+.step-list { display:flex;flex-direction:column;gap:10px; }
+.step-item { display:flex;align-items:center;gap:12px;font-size:0.86rem;color:var(--text-3);padding:8px 0;border-bottom:1px solid var(--border); }
+.step-item:last-child { border-bottom:none; }
+.step-item.done { color:var(--green-dark); }
+.step-num { width:28px;height:28px;border-radius:50%;background:var(--surface-2);border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:0.78rem;font-weight:700;flex-shrink:0;font-family:var(--font-display); }
+.step-item.done .step-num { background:var(--green-light);border-color:#a7f3d0;color:var(--green-dark); }

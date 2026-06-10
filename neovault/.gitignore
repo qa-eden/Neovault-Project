@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.db
+data/
+build/
+dist/
+.DS_Store
+*.log
+target/
+allure-results/
+allure-report/
+test-output/
+screenshots/
+.idea/
+*.iml
